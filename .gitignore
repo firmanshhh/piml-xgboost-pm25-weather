@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local / OS noise
+.DS_Store
+Thumbs.db
+*.log
+
+# Generated artifacts
+outputs/*
+!outputs/.gitkeep
+models/*.pkl
+!models/.gitkeep
+
+# Local datasets
+data/raw/*
+!data/raw/.gitkeep
+!data/raw/AWS/
+data/raw/AWS/*
+!data/raw/AWS/.gitkeep
+!data/raw/PM25/
+data/raw/PM25/*
+!data/raw/PM25/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Notebook checkpoints
+.ipynb_checkpoints/
